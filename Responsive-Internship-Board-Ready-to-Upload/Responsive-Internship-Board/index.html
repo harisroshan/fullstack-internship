@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore beginner-friendly internship opportunities across technology and design domains.">
+  <meta name="theme-color" content="#f7f7fb">
+  <title>Internship Board | Find your next opportunity</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to internship listings</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#" aria-label="Pathway home"><span class="brand-mark" aria-hidden="true">P</span> pathway<span class="brand-dot">.</span></a>
+      <nav aria-label="Main navigation">
+        <a class="nav-link active" href="#main">Explore internships</a>
+        <a class="nav-link" href="#about">About</a>
+      </nav>
+      <a class="nav-cta" href="#main">Find opportunities <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEXT CHAPTER STARTS HERE</div>
+        <h1>Find an internship.<br><span>Build your future.</span></h1>
+        <p class="hero-copy">Explore beginner-friendly opportunities, discover new skills, and take the next step in your career journey.</p>
+        <div class="hero-meta" aria-label="Board highlights">
+          <span>✦ Curated opportunities</span><span>✦ Beginner friendly</span><span>✦ Multiple domains</span>
+        </div>
+      </div>
+      <div class="hero-orb orb-one" aria-hidden="true"></div>
+      <div class="hero-orb orb-two" aria-hidden="true"></div>
+    </section>
+
+    <section class="container board-section" aria-labelledby="listing-title">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker">OPPORTUNITIES</p>
+          <h2 id="listing-title">Explore internships</h2>
+          <p class="section-subtitle">Find a role that matches your interests and start learning by doing.</p>
+        </div>
+        <div class="listing-count" id="listing-count" aria-live="polite">Loading opportunities…</div>
+      </div>
+
+      <form class="filter-panel" id="filter-form" role="search">
+        <div class="search-field">
+          <label for="search-input">Search internships</label>
+          <div class="input-wrap"><span aria-hidden="true">⌕</span>
+            <input id="search-input" name="search" type="search" placeholder="Search title, company or skill…" autocomplete="off">
+          </div>
+        </div>
+        <div class="select-field">
+          <label for="domain-filter">Domain</label>
+          <select id="domain-filter" name="domain">
+            <option value="all">All domains</option>
+          </select>
+        </div>
+        <div class="select-field">
+          <label for="type-filter">Work type</label>
+          <select id="type-filter" name="type">
+            <option value="all">All work types</option>
+            <option value="Remote">Remote</option>
+            <option value="Hybrid">Hybrid</option>
+            <option value="On-site">On-site</option>
+          </select>
+        </div>
+        <button class="reset-button" type="reset">Reset filters <span aria-hidden="true">↺</span></button>
+      </form>
+
+      <div class="results-toolbar">
+        <p id="results-summary">Showing available opportunities</p>
+        <span class="sort-note">Explore · Learn · Grow</span>
+      </div>
+      <div id="status-message" class="status-message" role="status" aria-live="polite">Loading internship data…</div>
+      <div id="internship-grid" class="internship-grid" aria-label="Internship results"></div>
+      <div id="empty-state" class="empty-state" hidden>
+        <div class="empty-icon" aria-hidden="true">⌕</div>
+        <h3>No internships found</h3>
+        <p>Try another keyword or choose a different filter.</p>
+        <button class="button button-secondary" id="clear-empty" type="button">Clear filters</button>
+      </div>
+      <div id="error-state" class="error-state" hidden>
+        <div class="empty-icon" aria-hidden="true">!</div>
+        <h3>We couldn't load the internships</h3>
+        <p>Please check that <code>data/internships.json</code> is included in the project, then try again.</p>
+        <button class="button button-secondary" id="retry-button" type="button">Try again</button>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="container about-inner">
+        <div><p class="section-kicker">A GOOD PLACE TO BEGIN</p><h2>Small steps.<br><span>Big possibilities.</span></h2></div>
+        <p>Every experience is an opportunity to learn. Explore different domains, build practical skills, and find a direction that excites you. Start curious and keep growing.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">P</span> pathway<span class="brand-dot">.</span></a>
+      <p>Practice project · Responsive Internship Board</p>
+      <a href="#main" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <dialog id="details-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-content">
+      <button class="dialog-close" id="dialog-close" type="button" aria-label="Close details">×</button>
+      <p class="section-kicker">INTERNSHIP DETAILS</p>
+      <h2 id="dialog-title"></h2>
+      <p class="dialog-company" id="dialog-company"></p>
+      <div class="dialog-tags" id="dialog-tags"></div>
+      <p id="dialog-description"></p>
+      <h3>Skills to explore</h3>
+      <ul id="dialog-skills"></ul>
+      <p class="dialog-note">This is sample internship information created for this demonstration project. Verify opportunities independently before applying.</p>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,131 @@
+[
+  {
+    "id": 1,
+    "title": "Frontend Developer Intern",
+    "company": "PixelCraft Studio",
+    "domain": "Web Development",
+    "type": "Remote",
+    "duration": "3 months",
+    "location": "Remote",
+    "description": "Help build accessible, responsive user interfaces using HTML, CSS and JavaScript. Work with a mentor to improve page layouts and reusable components.",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "level": "Beginner"
+  },
+  {
+    "id": 2,
+    "title": "Python Developer Intern",
+    "company": "CodeNest Labs",
+    "domain": "Python",
+    "type": "Hybrid",
+    "duration": "2 months",
+    "location": "Coimbatore, India",
+    "description": "Assist with small Python applications, data handling and debugging. Learn clean coding practices through guided tasks.",
+    "skills": [
+      "Python",
+      "Problem solving",
+      "Git"
+    ],
+    "level": "Beginner"
+  },
+  {
+    "id": 3,
+    "title": "Java Software Intern",
+    "company": "BrightByte Technologies",
+    "domain": "Java",
+    "type": "On-site",
+    "duration": "4 months",
+    "location": "Chennai, India",
+    "description": "Work on beginner-friendly Java modules, understand object-oriented programming and write simple unit tests with support from the team.",
+    "skills": [
+      "Java",
+      "OOP",
+      "SQL"
+    ],
+    "level": "Beginner"
+  },
+  {
+    "id": 4,
+    "title": "UI/UX Design Intern",
+    "company": "Northstar Creative",
+    "domain": "UI/UX Design",
+    "type": "Remote",
+    "duration": "3 months",
+    "location": "Remote",
+    "description": "Create wireframes and simple prototypes, review usability feedback and collaborate on clear, inclusive interface designs.",
+    "skills": [
+      "Wireframing",
+      "Prototyping",
+      "Figma"
+    ],
+    "level": "Beginner"
+  },
+  {
+    "id": 5,
+    "title": "Data Analyst Intern",
+    "company": "InsightWorks",
+    "domain": "Data Analytics",
+    "type": "Hybrid",
+    "duration": "3 months",
+    "location": "Bengaluru, India",
+    "description": "Support data cleaning and basic reporting tasks. Explore how charts and summaries help teams understand information.",
+    "skills": [
+      "Excel",
+      "Python",
+      "Data visualization"
+    ],
+    "level": "Beginner"
+  },
+  {
+    "id": 6,
+    "title": "Full Stack Developer Intern",
+    "company": "LaunchPad Systems",
+    "domain": "Web Development",
+    "type": "Remote",
+    "duration": "6 months",
+    "location": "Remote",
+    "description": "Learn how front-end pages communicate with simple back-end services and practise building small end-to-end features.",
+    "skills": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "APIs"
+    ],
+    "level": "Beginner"
+  },
+  {
+    "id": 7,
+    "title": "Cybersecurity Awareness Intern",
+    "company": "SafeNet Learning",
+    "domain": "Cybersecurity",
+    "type": "On-site",
+    "duration": "2 months",
+    "location": "Hyderabad, India",
+    "description": "Help prepare security awareness material, document common online safety practices and assist with basic research under supervision.",
+    "skills": [
+      "Research",
+      "Documentation",
+      "Networking basics"
+    ],
+    "level": "Beginner"
+  },
+  {
+    "id": 8,
+    "title": "Mobile App Developer Intern",
+    "company": "AppSpring",
+    "domain": "App Development",
+    "type": "Hybrid",
+    "duration": "3 months",
+    "location": "Pune, India",
+    "description": "Explore mobile application interfaces and assist with simple app screens, testing and bug documentation.",
+    "skills": [
+      "Java",
+      "UI basics",
+      "Testing"
+    ],
+    "level": "Beginner"
+  }
+]
